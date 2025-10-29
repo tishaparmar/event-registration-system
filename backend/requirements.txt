@@ -1,0 +1,12 @@
+Flask>=2.1
+Flask-SQLAlchemy>=3.0
+Flask-Migrate>=4.0
+Flask-JWT-Extended>=4.4
+Flask-Mail>=0.9.1
+python-dotenv>=1.0
+marshmallow>=3.19
+marshmallow-sqlalchemy>=0.28
+passlib>=1.7
+reportlab>=4.0
+pandas>=2.0
+itsdangerous>=2.1
