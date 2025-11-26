@@ -7,8 +7,7 @@ A full-featured event management platform with role-based access control for par
 ### For Participants
 - Browse and search approved events
 - Register for events with one click
-- View upcoming and past registrations
-- Download certificates for attended events
+- View upcoming events
 - Receive notifications for event updates
 
 ### For Organizers
@@ -22,7 +21,6 @@ A full-featured event management platform with role-based access control for par
 - Approve or reject events created by organizers
 - View all users and events
 - Manage the entire system
-- Generate reports
 
 ## Quick Start
 
